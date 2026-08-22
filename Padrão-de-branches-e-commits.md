@@ -16,6 +16,6 @@ Tipos: feat, fix, docs, style, refactor, test, chore, ci, build
 
 Exemplos:
 
-- feat(api): adiciona endpoint de atualizacao de tarefa
-- fix(frontend): corrige contagem de cartoes ao mover coluna
+- feat(api): adiciona endpoint de atualização de tarefa
+- fix(frontend): corrige contagem de cartões ao mover coluna
 - ci(actions): adiciona job de build da imagem docker
