@@ -5,7 +5,7 @@
 - **Produto de exemplo:** `KanbanFlow` — site de página única (SPA) para acompanhamento de tarefas em estilo Kanban, com CRUD completo
 - **Stack:** HTML + CSS + JavaScript (front) · PHP 8.4 + MariaDB (back) · Apache (servidor) · Docker/Docker Compose (containers) · GitHub Actions (pipeline de CI/CD)
 
-### 0.0 Links
+### Links
 - [README](https://github.com/olwr/kanbanflow-devops/blob/main/README.md)
 - [Licença](https://github.com/olwr/kanbanflow-devops/blob/main/LICENSE)
 - [Relatório](https://github.com/olwr/kanbanflow-devops/)
