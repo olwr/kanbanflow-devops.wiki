@@ -1,4 +1,4 @@
-## O que será construído
+## O que Será Construído
 
 Uma aplicação de quadro Kanban com três colunas (**A fazer**, **Em andamento**, **Concluído**), onde é possível criar, listar, editar, mover e excluir tarefas (CRUD completo). A aplicação roda em dois containers:
 ```
@@ -19,7 +19,7 @@ Uma aplicação de quadro Kanban com três colunas (**A fazer**, **Em andamento*
         └───────────────────────────────────────────┘
 ```
 
-## Estrutura final do repositório
+## Estrutura Final do Repositório
 ```
 kanbanflow/
 ├── .github/
@@ -58,4 +58,19 @@ kanbanflow/
 ├── LICENSE
 ├── README.md
 └── VERSION
+```
+
+## O que A Automação Faz]
+```
+ push em feature/*  ──► [CI] lint PHP + validação do compose
+                              │
+ Pull Request → dev ──► [CI] build da imagem + subida dos containers
+                              │        + testes de fumaça na API (CRUD)
+                              ▼
+ push em dev ─────────► [PROMOTE] abre/atualiza automaticamente
+                              │        o Pull Request dev → main
+                              ▼
+ merge em main ───────────► [DEPLOY] rebuild da imagem, tag com o SHA,
+                                     subida do container, verificação de
+                                     saúde e publicação da imagem
 ```
