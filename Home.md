@@ -31,7 +31,7 @@ Uma aplicação de quadro Kanban com três colunas (**A fazer**, **Em andamento*
         └───────────────────────────────────────────┘
 ```
 
- 0.2 Estrutura final do repositório
+### 0.2 Estrutura final do repositório
 ```
 kanbanflow/
 ├── .github/
