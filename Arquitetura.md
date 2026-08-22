@@ -60,7 +60,7 @@ kanbanflow/
 └── VERSION
 ```
 
-## O que A Automação Faz]
+## O que A Automação Faz
 ```
  push em feature/*  ──► [CI] lint PHP + validação do compose
                               │
