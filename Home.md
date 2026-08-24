@@ -8,4 +8,4 @@
 ### Links
 - [README](https://github.com/olwr/kanbanflow-devops/blob/main/README.md)
 - [Licença](https://github.com/olwr/kanbanflow-devops/blob/main/LICENSE)
-- [Relatório](https://github.com/olwr/kanbanflow-devops/)
+- [Relatório](https://github.com/olwr/kanbanflow-devops/blob/main/Relatorio_KanbanFlow_DevOps.md)
