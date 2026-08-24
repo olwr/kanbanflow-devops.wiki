@@ -6,7 +6,7 @@ docker compose ps                 # estado dos containers
 docker compose logs -f app        # logs do Apache/PHP
 docker compose down -v            # derruba e apaga o volume do banco
 docker exec -it kanban_app bash   # shell dentro do container da aplicação
-docker exec -it kanban_db mariadb -u kanban_user -p kanbanflow
+docker exec -it kanban_db sh -c 'mariadb -u "$MARIADB_USER" -p"$MARIADB_PASSWORD" "$MARIADB_DATABASE"'
 ```
 
 ## Git
